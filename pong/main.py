@@ -1,6 +1,7 @@
 from turtle import Screen
 from paddle import Paddle
 from ball import Ball
+from scoreboard import Scoreboard
 import time
 
 screen = Screen()
@@ -12,6 +13,7 @@ screen.tracer(0)
 ryan_player = Paddle((350, 0))
 silver_player = Paddle((-350, 0))
 ball = Ball()
+scoreboard = Scoreboard()
 
 screen.listen()
 screen.onkey(ryan_player.go_up, "Up")
@@ -21,7 +23,7 @@ screen.onkey(silver_player.go_down, "s")
 
 game_on = True
 while game_on:
-    time.sleep(1)
+    time.sleep(0.1)
     screen.update()
     ball.move()
 
@@ -31,11 +33,18 @@ while game_on:
         ball.bounce_y()
 
     #detect collision with the paddle
-    if ball.distance(ryan_player) < 50 and ball.xcor() > 340:
+    if ball.distance(ryan_player) < 50 and ball.xcor() > 320 or ball.distance(silver_player) < 50 and ball.xcor() < -320:
         ball.bounce_x()
 
+    #detect R paddle misses
+    if ball.xcor() > 380:
+        ball.reset_position()
+        scoreboard.p1_point()
 
-
+    #detect L paddle misses
+    if ball.xcor() < -380:
+        ball.reset_position()
+        scoreboard.p2_point()
 
 
 screen.exitonclick()
