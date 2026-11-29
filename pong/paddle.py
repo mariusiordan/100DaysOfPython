@@ -23,3 +23,6 @@ class Paddle(Turtle):
 
     def go_down(self):
         self.sety(self.ycor() - 20)
+
+    def reset_position(self, position):
+        self.goto(position)
