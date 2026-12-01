@@ -1,0 +1,7 @@
+PC001,E001,Dell OptiPlex 5060,Windows 11
+PC002,E002,HP EliteBook 840,Windows 11
+PC003,E003,Dell Latitude 5420,Windows 10
+PC004,E004,Lenovo ThinkPad T14,Windows 11
+PC005,E005,Dell OptiPlex 7090,Windows 11
+PC006,E006,HP ProDesk 600,Windows 10
+PC007,E007,Lenovo ThinkCentre M720,Windows 11

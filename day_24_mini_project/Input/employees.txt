@@ -1,0 +1,7 @@
+E001,John Smith,IT
+E002,Emma Wilson,HR
+E003,David Brown,Finance
+E004,Sophie Taylor,Marketing
+E005,James Miller,IT
+E006,Olivia Davis,Finance
+E007,Daniel White,HR
