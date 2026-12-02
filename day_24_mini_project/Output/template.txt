@@ -1,0 +1,13 @@
+=============================================
+           IT ASSET REPORT
+=============================================
+Employee ID:  [ID]
+Name:         [NAME]
+Department:   [DEPARTMENT]
+
+Assigned computers:
+[COMPUTERS]
+
+Total computers: [TOTAL]
+=============================================
+Checked by: ____________   Date: __________
