@@ -1,0 +1,13 @@
+=============================================
+           IT ASSET REPORT
+=============================================
+Employee ID:  E004
+Name:         Sophie Taylor
+Department:   Marketing
+
+Assigned computers:
+  - PC004  Lenovo ThinkPad T14  Windows 11
+
+Total computers: 1
+=============================================
+Checked by: ____________   Date: __________

@@ -1,0 +1,13 @@
+=============================================
+           IT ASSET REPORT
+=============================================
+Employee ID:  E003
+Name:         David Brown
+Department:   Finance
+
+Assigned computers:
+  - PC003  Dell Latitude 5420  Windows 10
+
+Total computers: 1
+=============================================
+Checked by: ____________   Date: __________

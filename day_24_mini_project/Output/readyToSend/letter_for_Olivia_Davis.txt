@@ -1,0 +1,13 @@
+=============================================
+           IT ASSET REPORT
+=============================================
+Employee ID:  E006
+Name:         Olivia Davis
+Department:   Finance
+
+Assigned computers:
+  - PC006  HP ProDesk 600  Windows 10
+
+Total computers: 1
+=============================================
+Checked by: ____________   Date: __________

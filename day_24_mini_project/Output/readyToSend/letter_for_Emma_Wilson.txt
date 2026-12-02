@@ -1,0 +1,13 @@
+=============================================
+           IT ASSET REPORT
+=============================================
+Employee ID:  E002
+Name:         Emma Wilson
+Department:   HR
+
+Assigned computers:
+  - PC002  HP EliteBook 840  Windows 11
+
+Total computers: 1
+=============================================
+Checked by: ____________   Date: __________

@@ -1,0 +1,13 @@
+=============================================
+           IT ASSET REPORT
+=============================================
+Employee ID:  E005
+Name:         James Miller
+Department:   IT
+
+Assigned computers:
+  - PC005  Dell OptiPlex 7090  Windows 11
+
+Total computers: 1
+=============================================
+Checked by: ____________   Date: __________
