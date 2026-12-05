@@ -44,7 +44,7 @@ class CoffeeMaker:
         """Take the ingredients out of the machine and 'brew' the drink.
 
         This method TRUSTS that is_resource_sufficient() was called
-        first. The CoffeeMachine class in main.py makes sure of that.
+        first. The CoffeeMachine class in csv_import.py makes sure of that.
         """
         for item, needed in drink.ingredients.items():
             self.resources[item] -= needed

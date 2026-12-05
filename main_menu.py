@@ -45,10 +45,10 @@ def run_program(choice):
         5: ("Day_5/Loops_Day_5.py", "Day 5 - Loops"),
         6: ("Day_6/Day_6_Function.py", "Day 6 - Functions"),
         7: ("hangman_7/Day_7_Hangman.py", "Day 7 - Hangman Game"),
-        8: ("Caesar Cipher/main.py", "Day 8 - Caesar Cipher"),
-        9: ("Day_9_Dictionaries/main.py", "Day 9 - Dictionaries"),
-        10: ("Day_10_Return_Function/main.py", "Day 10 - Return Functions"),
-        11: ("auction/main.py", "Secret Auction"),
+        8: ("Caesar Cipher/csv_import.py", "Day 8 - Caesar Cipher"),
+        9: ("Day_9_Dictionaries/csv_import.py", "Day 9 - Dictionaries"),
+        10: ("Day_10_Return_Function/csv_import.py", "Day 10 - Return Functions"),
+        11: ("auction/csv_import.py", "Secret Auction"),
     }
     
     if choice in programs:

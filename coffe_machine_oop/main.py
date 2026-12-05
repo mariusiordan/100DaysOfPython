@@ -1,9 +1,9 @@
 # =====================================================================
-#  main.py  -  START THE PROGRAM FROM HERE:  python3 main.py
+#  csv_import.py  -  START THE PROGRAM FROM HERE:  python3 csv_import.py
 #  ---------------------------------------------------------------------
 #  Project structure:
 #
-#    main.py           -> Receipt, Technician, CoffeeMachine (the "boss")
+#    csv_import.py           -> Receipt, Technician, CoffeeMachine (the "boss")
 #    menu.py           -> MenuItem, Menu
 #    coffee_maker.py   -> CoffeeMaker   (ingredients)
 #    money_machine.py  -> MoneyMachine  (coins and profit)
@@ -193,7 +193,7 @@ class CoffeeMachine:
 
 # =====================================================================
 #  This block runs ONLY when you start this file directly:
-#      python3 main.py        -> runs
+#      python3 csv_import.py        -> runs
 #      import main            -> does NOT run (useful for tests later)
 # =====================================================================
 if __name__ == "__main__":
